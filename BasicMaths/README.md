@@ -2,15 +2,22 @@
 
 Java programs for basic math problems:
 
-- `CountOfDigits` counts the digits in an integer.
-- `ExtrationOfDigits` prints an integer's digits from right to left.
-- `ReverseOfNum` prints the integer with its digits reversed.
-- `CheckNumisPalindrome` checks whether an integer is a palindrome.
+- `CheckForArmstrongNum`
+- `CheckNumisPalindrome`
+- `CheckPrimeNum`
+- `CountOfDigits`
+- `CountThePrimeUptoN`
+- `ExtrationOfDigits`
+- `FactorialTrailZero`
+- `FindGCD`
+- `FindNDivisors`
+- `PerfectNum`
+- `ReverseOfNum`
 
 Compile the programs from the repository root:
 
 ```sh
-javac -d out DSAQues/BasicMaths/*.java
+javac -d out BasicMaths/*.java
 ```
 
 Run a program, for example:
